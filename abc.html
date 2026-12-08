@@ -1,0 +1,13 @@
+<button id="btn">Click Me</button>
+<p id="result"></p>
+<script>
+    const btn=document.getElementById("btn");
+    btn.addEventListener("click",function(){
+        document.getElementById("result").textContent="Button Clicked!"
+    });
+    const pattern=/^\d{10}$/;
+    console.log(pattern.test("9876543210"));
+    //true
+    console.log(pattern.test("98765"));
+    //false
+</script> 
